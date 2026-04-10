@@ -19,7 +19,7 @@ export class GlobalFeedPage
 
 }
 
-
+ 
 /*
 test('test', async ({ page }) => {
   await page.goto('https://realworld.qa.guru/');
