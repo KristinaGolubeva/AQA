@@ -189,7 +189,7 @@ test.only('Пользователь может добавить автора в 
     await register.signup(user);
 
     await expect(yourfeed.getProfileName()).toContainText(user.username);
-    // кликаем на Global чтобы увидеть все статьи
+    // кликаем на Global чтобы увидеть все  статьи
     await yourfeed.gotoGlobal();
     // кликаем на статью рандомную (почти)
     await global.gotoArticle(2);
