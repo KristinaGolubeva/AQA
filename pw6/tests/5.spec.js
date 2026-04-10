@@ -199,4 +199,4 @@ test.only('Пользователь может добавить автора в 
     await myarticle.makeFavorite();
     //проверяем, что значение изменилось на +1
     await expect(myarticle.favoriteCounter).toHaveText(new RegExp(`\\(\\s*${before + 1}\\s*\\)`));
-});
+}); 
