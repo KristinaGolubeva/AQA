@@ -11,7 +11,7 @@ export class GlobalFeedPage
     await this.AnyArticle.first().waitFor();
 
     // кликаем по нужной (по умолчанию — первой)
-    await this.AnyArticle.nth(index).click();
+    await this.AnyArticle.nth(index).click(); 
 }
 
 

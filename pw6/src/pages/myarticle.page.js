@@ -46,7 +46,7 @@ async getFavoriteCount() {
     return num;
   }
 async makeFavorite(){
-    await this.FavoriteButton.click();
+    await this.FavoriteButton.click(); 
 }
 
 
